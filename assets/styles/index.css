@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#container-login {
+    width: 30%;
+    height: 680px;
+    background-color: white;
+    box-shadow: black 5px 5px 10px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#caixa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+
+#caixa h1{
+    font-size: 40px;
+}
+
+#input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+    gap: 30px;
+}
+
+input {
+    padding: 15px;
+    width: 105%;
+    border-radius: 10px;
+    border-color: rgba(156, 156, 156, 0.507) ;
+    background-color: rgb(250, 250, 250);
+
+}
+
+#esqueceu-senha {
+    width: 60%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    text-decoration: none;
+    
+}
+
+#botao{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#botao button{
+    width: 60%;
+    height: 45px;
+    border-radius: 10px;
+    background-color: transparent;
+    background-image:  linear-gradient( to right, rgb(89, 114, 253), blue ); 
+    color: white;
+    transition: all 0.3s ease ;
+    border: none;
+}
+
+#botao button:hover{
+    cursor: pointer;
+    transition: all 0.3s ease ;
+}
+
+#botao p{
+    font-size: 15px;
+}
+
+#cadastre-se {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.texto{
+    width: 60%;
+    display: flex;
+    
+}
+
+#input p{
+    font-size: 17px;
+
+}
+.textin{
+    width:60%;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    text-decoration: none;
+    outline: none;
+    color: rgb(21, 14, 133);
+}

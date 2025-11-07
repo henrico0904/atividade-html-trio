@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#container-login {
+  width: 80%;
+  height: 680px;
+  background-color: white;
+  box-shadow: black 5px 5px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#login {
+  height: 90%;
+  width: 50%;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#imagem {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top-right-radius:20px; 
+  display: inline-block;
+  background-image: url("../images/vegas.jpg");
+  background-color: rgba(0, 47, 255, 0.4); /* verde translúcido */
+  background-blend-mode: multiply; /* mistura cor + imagem */
+  background-size: cover;
+  background-position: center;
+  flex-direction: column;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+}
+
+
+#caixa {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  width: 80%;
+  flex-direction: column;
+  margin-bottom: 40px;
+  margin-left: 70px;
+  margin-top: 50px;
+}
+
+#caixa h1 {
+  font-size: 40px;
+}
+
+#input {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  flex-direction: column;
+  gap: 30px;
+  margin-left: 70px;
+}
+
+input {
+  padding: 15px;
+  width: 115%;
+  border-radius: 10px;
+  border-color: rgba(156, 156, 156, 0.507);
+  background-color: rgb(250, 250, 250);
+}
+
+#esqueceu-senha {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  margin-top: 30px;
+}
+#esqueceu {
+  margin-right: 20px;
+}
+
+#botao {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#botao button {
+  width: 70%;
+  height: 45px;
+  border-radius: 10px;
+  background-color: transparent;
+  background-image: linear-gradient(to right, rgb(89, 114, 253), blue);
+  color: white;
+  transition: all 0.3s ease;
+  border: none;
+  margin-top: 45px;
+  margin-right: 12%;
+}
+
+#botao button:hover {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#botao p {
+  font-size: 15px;
+}
+
+#cadastre-se {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 4px;
+  margin-top: 40px;
+  margin-left: 30%;
+}
+
+
+#input p {
+  font-size: 17px;
+}
+.textin {
+  width: 60%;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+a:hover {
+  text-decoration: none;
+  outline: none;
+  color: rgb(21, 14, 133);
+}
+
+#checkbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 70px;
+}
+
+#checkbox p {
+  width: auto;
+  height: 100px;
+}
+
+#lembrar {
+  margin-right: 35%;
+}
+
+.texto {
+  color: rgb(255, 255, 255); 
+  font-size: 24px;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+}
